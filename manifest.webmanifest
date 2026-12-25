@@ -1,0 +1,12 @@
+{
+  "name": "DN AI Scanner",
+  "short_name": "DN Scanner",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f5fa",
+  "theme_color": "#101b3d",
+  "description": "Scan questions and study with AI",
+  "icons": []
+}
